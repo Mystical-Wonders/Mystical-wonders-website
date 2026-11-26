@@ -1,0 +1,967 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystical Wonders Events | Bespoke Event Planning, Decor & Luxury Hampers</title>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF8F5',
+                        champagne: '#F3ECE1',
+                        sand: '#E6DCCB',
+                        sage: {
+                            light: '#E3EAE5',
+                            DEFAULT: '#4A6B5D',
+                            dark: '#233B31',
+                            deep: '#182A22'
+                        },
+                        gold: {
+                            light: '#DFC58B',
+                            DEFAULT: '#C5A059',
+                            dark: '#9E7B38'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(35, 59, 49, 0.08)',
+                        'card': '0 4px 24px -4px rgba(35, 59, 49, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-ivory text-sage-deep font-sans antialiased selection:bg-gold/30 selection:text-sage-deep">
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header id="navbar" class="sticky top-0 z-40 w-full bg-ivory/90 backdrop-blur-md border-b border-sand/60 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full bg-sage-dark flex items-center justify-center text-gold border border-gold/40 shadow-sm group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-sparkles text-sm"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-sage-dark block leading-none">Mystical Wonders</span>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-gold-dark font-semibold block mt-1">Events & Wrap & Wonder</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-sm font-medium text-sage-dark/80 hover:text-gold-dark transition-colors">Home</a>
+                    <a href="#services" class="text-sm font-medium text-sage-dark/80 hover:text-gold-dark transition-colors">Services</a>
+                    <a href="#portfolio" class="text-sm font-medium text-sage-dark/80 hover:text-gold-dark transition-colors">Portfolio</a>
+                    <a href="#booking" class="text-sm font-medium text-sage-dark/80 hover:text-gold-dark transition-colors">Book Now</a>
+                </nav>
+
+                <!-- Primary CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#booking" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-sage-dark text-ivory text-sm font-medium hover:bg-sage transition-all duration-300 shadow-sm hover:shadow">
+                        <span>Get a Quote</span>
+                        <i class="fa-solid fa-arrow-right text-xs text-gold"></i>
+                    </a>
+                    
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-sage-dark hover:bg-champagne transition-colors">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory border-b border-sand px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-sage-dark hover:bg-champagne transition-colors">Home</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-sage-dark hover:bg-champagne transition-colors">Services & Packages</a>
+            <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-sage-dark hover:bg-champagne transition-colors">Portfolio Gallery</a>
+            <a href="#booking" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-sage-dark hover:bg-champagne transition-colors">Book Now</a>
+            <div class="pt-2 px-4">
+                <a href="#booking" class="mobile-nav-link w-full flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-sage-dark text-ivory text-sm font-medium">
+                    <span>Request a Custom Quote</span>
+                    <i class="fa-solid fa-sparkles text-gold text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden pt-10 pb-20 lg:py-28 bg-gradient-to-b from-champagne/70 via-ivory to-ivory">
+        <!-- Decorative Background Blurs -->
+        <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-96 h-96 bg-gold/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-96 h-96 bg-sage/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Content -->
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-champagne border border-gold/30 text-sage-dark text-xs font-semibold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                        Serving Nairobi, Kitengela & Environs
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-sage-dark leading-[1.15]">
+                        Crafting Unforgettable <span class="italic font-normal text-gold-dark">Moments</span> & Bespoke Gifting.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-sage-dark/75 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        From breathtaking weddings and refined corporate galas to curated luxury gift hampers by <strong class="font-semibold text-sage-dark">Wrap & Wonder</strong>—we bring timeless elegance and seamless execution to every celebration.
+                    </p>
+
+                    <!-- Dual CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#booking" class="w-full sm:w-auto px-8 py-4 rounded-full bg-sage-dark text-ivory font-medium text-sm hover:bg-sage transition-all duration-300 shadow-soft flex items-center justify-center gap-2.5 group">
+                            <span>Book a Consultation</span>
+                            <i class="fa-solid fa-calendar-check text-gold group-hover:translate-x-0.5 transition-transform"></i>
+                        </a>
+                        <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-sage-dark border border-sand font-medium text-sm hover:border-gold hover:bg-champagne/40 transition-all duration-300 flex items-center justify-center gap-2">
+                            <span>Explore Services</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="pt-6 border-t border-sand/70 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-sage-dark">100%</p>
+                            <p class="text-xs text-sage-dark/65">Tailored Concepts</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-sage-dark">2-in-1</p>
+                            <p class="text-xs text-sage-dark/65">Events & Luxury Gifts</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-sage-dark">5.0 <i class="fa-solid fa-star text-gold text-sm"></i></p>
+                            <p class="text-xs text-sage-dark/65">Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Collage -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-lg lg:max-w-none">
+                        <!-- Main Hero Image -->
+                        <div class="rounded-3xl overflow-hidden shadow-soft border-4 border-white aspect-[4/5] sm:aspect-[4/4] lg:aspect-[4/5]">
+                            <img 
+                                src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Luxury floral tablescape and wedding reception decor by Mystical Wonders Events" 
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                                onerror="this.src='https://placehold.co/800x1000/E3EAE5/233B31?text=Mystical+Wonders+Events'"
+                            >
+                        </div>
+
+                        <!-- Floating Secondary Card (Wrap & Wonder) -->
+                        <div class="hidden sm:flex items-center gap-4 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-soft border border-sand/80 absolute -bottom-6 -left-6 max-w-xs">
+                            <img 
+                                src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=300&q=80" 
+                                alt="Wrap & Wonder Luxury Gift Box" 
+                                class="w-16 h-16 rounded-xl object-cover shrink-0"
+                                onerror="this.src='https://placehold.co/150x150/F3ECE1/233B31?text=Wrap+%26+Wonder'"
+                            >
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-gold-dark">Signature Division</span>
+                                <h3 class="font-serif text-base font-semibold text-sage-dark">Wrap & Wonder</h3>
+                                <p class="text-xs text-sage-dark/70 leading-snug">Bespoke gift hampers & luxury packaging.</p>
+                            </div>
+                        </div>
+
+                        <!-- Decorative Gold Frame Accent -->
+                        <div class="hidden lg:block -z-10 absolute -top-5 -right-5 w-full h-full rounded-3xl border-2 border-gold/30"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES & PACKAGES SECTION ==================== -->
+    <section id="services" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">What We Do</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-sage-dark mt-2">Curated Services & Packages</h2>
+                <p class="text-sage-dark/70 mt-4 text-sm sm:text-base">
+                    Whether you are hosting an intimate celebration in Kitengela, a grand wedding in Nairobi, or sending executive appreciation gifts, we tailor every detail to your vision.
+                </p>
+            </div>
+
+            <!-- Interactive Service Pillar Switcher Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12" role="tablist">
+                <button onclick="switchServiceTab('all')" id="tab-all" class="service-tab active px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-sage-dark text-ivory shadow-sm">
+                    All Offerings
+                </button>
+                <button onclick="switchServiceTab('planning')" id="tab-planning" class="service-tab px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-champagne/60 text-sage-dark hover:bg-champagne">
+                    Event Planning
+                </button>
+                <button onclick="switchServiceTab('decor')" id="tab-decor" class="service-tab px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-champagne/60 text-sage-dark hover:bg-champagne">
+                    Decor & Styling
+                </button>
+                <button onclick="switchServiceTab('hampers')" id="tab-hampers" class="service-tab px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-champagne/60 text-sage-dark hover:bg-champagne">
+                    Wrap & Wonder Hampers
+                </button>
+            </div>
+
+            <!-- 3 Core Pillars Grid -->
+            <div id="services-grid" class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Full Event Planning & Coordination -->
+                <div data-service="planning" class="service-card group bg-ivory rounded-3xl p-8 border border-sand/70 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-6 group-hover:bg-sage-dark group-hover:text-gold transition-colors">
+                            <i class="fa-solid fa-clipboard-check text-2xl"></i>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-dark">Seamless Execution</span>
+                        <h3 class="font-serif text-2xl font-semibold text-sage-dark mt-1 mb-3">Full Event Planning & Coordination</h3>
+                        <p class="text-sm text-sage-dark/75 leading-relaxed mb-6">
+                            Stress-free planning from concept to curtain call. We handle budgeting, vendor sourcing, timeline management, and on-site coordination so you stay present in the moment.
+                        </p>
+                        <ul class="space-y-3 text-sm text-sage-dark/85 border-t border-sand/60 pt-5 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Traditional & White Weddings (Ruracio, Receptions)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Corporate Launches, Galas & Conferences</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Milestone Birthdays, Bridal & Baby Showers</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Day-Of Coordination & Vendor Supervision</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Full Event Planning & Coordination')" class="w-full py-3.5 px-5 rounded-2xl bg-white border border-sand text-sage-dark font-medium text-sm hover:bg-sage-dark hover:text-ivory hover:border-sage-dark transition-colors flex items-center justify-center gap-2">
+                        <span>Inquire About Planning</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Card 2: Bespoke Event Decor & Styling -->
+                <div data-service="decor" class="service-card group bg-ivory rounded-3xl p-8 border border-sand/70 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+                    <!-- Subtle Popular Tag -->
+                    <div class="absolute top-5 right-5 px-3 py-1 rounded-full bg-gold/20 text-gold-dark text-[11px] font-bold uppercase tracking-wider">
+                        Signature Styling
+                    </div>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-6 group-hover:bg-sage-dark group-hover:text-gold transition-colors">
+                            <i class="fa-solid fa-wand-magic-sparkles text-2xl"></i>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-dark">Visual Transformation</span>
+                        <h3 class="font-serif text-2xl font-semibold text-sage-dark mt-1 mb-3">Bespoke Event Decor & Styling</h3>
+                        <p class="text-sm text-sage-dark/75 leading-relaxed mb-6">
+                            We transform tents, gardens, and halls into immersive aesthetic sanctuaries with rich textures, fresh florals, custom backdrops, and warm ambient lighting.
+                        </p>
+                        <ul class="space-y-3 text-sm text-sage-dark/85 border-t border-sand/60 pt-5 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Fresh & Silk Floral Arches & Centerpieces</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Luxury Ceiling Draping & Tent Styling</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Curated Tablescapes, Charger Plates & Linens</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Mood Uplighting, Fairy Lights & Photo Booths</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Bespoke Event Decor & Styling')" class="w-full py-3.5 px-5 rounded-2xl bg-sage-dark text-ivory font-medium text-sm hover:bg-sage transition-colors flex items-center justify-center gap-2 shadow-sm">
+                        <span>Request Decor Quote</span>
+                        <i class="fa-solid fa-arrow-right text-xs text-gold"></i>
+                    </button>
+                </div>
+
+                <!-- Card 3: Wrap & Wonder — Luxury Gift Hampers -->
+                <div data-service="hampers" class="service-card group bg-champagne/45 rounded-3xl p-8 border border-gold/40 shadow-card hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gold/20 text-gold-dark flex items-center justify-center mb-6 group-hover:bg-gold-dark group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-gift text-2xl"></i>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-dark">Wrap & Wonder Collection</span>
+                        <h3 class="font-serif text-2xl font-semibold text-sage-dark mt-1 mb-3">Luxury Gift Hampers & Packaging</h3>
+                        <p class="text-sm text-sage-dark/75 leading-relaxed mb-6">
+                            Elevate the art of giving. Our dedicated gifting studio curates artisanal gift boxes, corporate appreciation hampers, and bespoke trousseau packaging.
+                        </p>
+                        <ul class="space-y-3 text-sm text-sage-dark/85 border-t border-gold/25 pt-5 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Executive Corporate & Holiday Gift Hampers</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Bridesmaid Proposal & Wedding Welcome Boxes</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Custom Keepsake Boxes, Satin Ribbons & Wax Seals</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-dark mt-1 text-xs"></i>
+                                <span>Same-Day & Scheduled Delivery in Nairobi & Kitengela</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Wrap & Wonder — Luxury Gift Hamper')" class="w-full py-3.5 px-5 rounded-2xl bg-white border border-gold/50 text-sage-dark font-medium text-sm hover:bg-gold-dark hover:text-white hover:border-gold-dark transition-colors flex items-center justify-center gap-2">
+                        <span>Order Custom Hampers</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO / GALLERY SECTION ==================== -->
+    <section id="portfolio" class="py-20 lg:py-28 bg-ivory border-t border-sand/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header & Filter Controls -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">Our Work</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-sage-dark mt-2">Curated Portfolio</h2>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterPortfolio('all')" data-filter="all" class="portfolio-filter active px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sage-dark text-ivory transition-all">
+                        All
+                    </button>
+                    <button onclick="filterPortfolio('weddings')" data-filter="weddings" class="portfolio-filter px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-sand text-sage-dark hover:border-gold transition-all">
+                        Weddings & Decor
+                    </button>
+                    <button onclick="filterPortfolio('corporate')" data-filter="corporate" class="portfolio-filter px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-sand text-sage-dark hover:border-gold transition-all">
+                        Corporate Events
+                    </button>
+                    <button onclick="filterPortfolio('hampers')" data-filter="hampers" class="portfolio-filter px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-sand text-sage-dark hover:border-gold transition-all">
+                        Gift Hampers
+                    </button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Portfolio Item 1 -->
+                <div data-category="weddings" onclick="openLightbox(0)" class="portfolio-item group relative rounded-3xl overflow-hidden bg-champagne aspect-[4/3] cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" 
+                        alt="Garden Wedding Reception Styling" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.src='https://placehold.co/800x600/E3EAE5/233B31?text=Garden+Wedding+Decor'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-sage-deep/85 via-sage-deep/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">Weddings & Decor</span>
+                        <h3 class="font-serif text-xl text-white font-medium mt-1">Champagne & Sage Garden Reception</h3>
+                        <p class="text-xs text-ivory/80 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-expand text-gold"></i> Click to view details
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div data-category="hampers" onclick="openLightbox(1)" class="portfolio-item group relative rounded-3xl overflow-hidden bg-champagne aspect-[4/3] cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80" 
+                        alt="Wrap & Wonder Luxury Keepsake Box" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.src='https://placehold.co/800x600/F3ECE1/233B31?text=Wrap+%26+Wonder+Hamper'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-sage-deep/85 via-sage-deep/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">Gift Hampers</span>
+                        <h3 class="font-serif text-xl text-white font-medium mt-1">Wrap & Wonder Executive Keepsake Box</h3>
+                        <p class="text-xs text-ivory/80 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-expand text-gold"></i> Click to view details
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div data-category="corporate" onclick="openLightbox(2)" class="portfolio-item group relative rounded-3xl overflow-hidden bg-champagne aspect-[4/3] cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80" 
+                        alt="Nairobi Corporate Gala Dinner" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.src='https://placehold.co/800x600/E3EAE5/233B31?text=Corporate+Gala+Nairobi'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-sage-deep/85 via-sage-deep/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">Corporate Events</span>
+                        <h3 class="font-serif text-xl text-white font-medium mt-1">Annual Corporate Awards & Gala Dinner</h3>
+                        <p class="text-xs text-ivory/80 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-expand text-gold"></i> Click to view details
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div data-category="weddings" onclick="openLightbox(3)" class="portfolio-item group relative rounded-3xl overflow-hidden bg-champagne aspect-[4/3] cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" 
+                        alt="Candlelit Floral Tablescape" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.src='https://placehold.co/800x600/F3ECE1/233B31?text=Floral+Tablescape'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-sage-deep/85 via-sage-deep/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">Weddings & Decor</span>
+                        <h3 class="font-serif text-xl text-white font-medium mt-1">Intimate Candlelit Evening Tablescape</h3>
+                        <p class="text-xs text-ivory/80 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-expand text-gold"></i> Click to view details
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div data-category="hampers" onclick="openLightbox(4)" class="portfolio-item group relative rounded-3xl overflow-hidden bg-champagne aspect-[4/3] cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=900&q=80" 
+                        alt="Bridal & Celebration Gift Packaging" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.src='https://placehold.co/800x600/E3EAE5/233B31?text=Bridal+Gift+Packaging'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-sage-deep/85 via-sage-deep/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">Gift Hampers</span>
+                        <h3 class="font-serif text-xl text-white font-medium mt-1">Satin Ribbon & Custom Bridal Trousseau Boxes</h3>
+                        <p class="text-xs text-ivory/80 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-expand text-gold"></i> Click to view details
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div data-category="corporate" onclick="openLightbox(5)" class="portfolio-item group relative rounded-3xl overflow-hidden bg-champagne aspect-[4/3] cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80" 
+                        alt="Executive Product Launch Setup" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.src='https://placehold.co/800x600/F3ECE1/233B31?text=Brand+Launch+Event'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-sage-deep/85 via-sage-deep/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">Corporate Events</span>
+                        <h3 class="font-serif text-xl text-white font-medium mt-1">Brand Launch & VIP Cocktail Lounge</h3>
+                        <p class="text-xs text-ivory/80 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-expand text-gold"></i> Click to view details
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-sage-deep/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+        <div class="relative max-w-3xl w-full bg-ivory rounded-3xl overflow-hidden shadow-2xl border border-gold/30" onclick="event.stopPropagation()">
+            <!-- Close Button -->
+            <button onclick="closeLightbox()" aria-label="Close Lightbox" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-sage-dark/80 text-ivory hover:bg-sage-dark flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="aspect-[16/10] bg-champagne overflow-hidden">
+                <img id="lightbox-img" src="" alt="Portfolio Preview" class="w-full h-full object-cover">
+            </div>
+
+            <div class="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span id="lightbox-category" class="text-xs font-bold uppercase tracking-wider text-gold-dark">Category</span>
+                    <h3 id="lightbox-title" class="font-serif text-2xl font-semibold text-sage-dark mt-1">Project Title</h3>
+                    <p id="lightbox-desc" class="text-sm text-sage-dark/75 mt-2">Project description goes here.</p>
+                </div>
+                <button onclick="bookFromLightbox()" class="shrink-0 px-6 py-3 rounded-full bg-sage-dark text-ivory text-sm font-medium hover:bg-sage transition-colors">
+                    Inquire Similar Style
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== BOOKING & INQUIRY SECTION ==================== -->
+    <section id="booking" class="py-20 lg:py-28 bg-champagne/50 border-t border-sand/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Column: Direct Contact & Quick Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">Let's Create Magic</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sage-dark mt-2">Plan Your Event or Order a Hamper</h2>
+                        <p class="text-sm sm:text-base text-sage-dark/75 mt-3 leading-relaxed">
+                            Share your event date, theme ideas, or custom gifting needs. Our team will respond within 24 hours with a tailored proposal.
+                        </p>
+                    </div>
+
+                    <!-- Quick Contact Cards -->
+                    <div class="space-y-4">
+                        <!-- WhatsApp Direct Card -->
+                        <a href="https://wa.me/254702712444?text=Hello%20Mystical%20Wonders%20Events!%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 rounded-2xl bg-white border border-sand hover:border-emerald-500/50 shadow-card transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-sage-dark text-sm">WhatsApp & Direct Call</h3>
+                                <p class="text-xs text-sage-dark/80 font-medium mt-0.5">+254 702 712 444</p>
+                                <p class="text-[11px] text-sage-dark/60">Tap to chat for quick quotes & hamper catalogs</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-sage-dark/40 group-hover:text-emerald-700"></i>
+                        </a>
+
+                        <!-- Direct Phone Call Card -->
+                        <a href="tel:+254702712444" class="flex items-center gap-4 p-5 rounded-2xl bg-white border border-sand hover:border-gold shadow-card transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-sage-light text-sage-dark flex items-center justify-center shrink-0 group-hover:bg-sage-dark group-hover:text-gold transition-colors">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-sage-dark text-sm">Call Our Planning Desk</h3>
+                                <p class="text-xs text-sage-dark/80 font-medium mt-0.5">+254 702 712 444</p>
+                            </div>
+                            <span class="px-3 py-1.5 rounded-lg bg-ivory border border-sand text-xs font-medium text-sage-dark group-hover:bg-champagne transition-colors">Call</span>
+                        </a>
+
+                        <!-- Email Card -->
+                        <div class="flex items-center gap-4 p-5 rounded-2xl bg-white border border-sand shadow-card">
+                            <div class="w-12 h-12 rounded-xl bg-champagne text-gold-dark flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-envelope text-xl"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h3 class="font-semibold text-sage-dark text-sm">Email Us Directly</h3>
+                                <a href="mailto:mysticalwondersevents@gmail.com" id="business-email" class="block text-xs text-sage-dark/80 hover:text-gold-dark truncate mt-0.5">mysticalwondersevents@gmail.com</a>
+                            </div>
+                            <button onclick="copyEmail()" id="copy-email-btn" class="px-3 py-1.5 rounded-lg bg-ivory border border-sand text-xs font-medium text-sage-dark hover:bg-champagne transition-colors shrink-0">
+                                Copy
+                            </button>
+                        </div>
+
+                        <!-- Service Area Card -->
+                        <div class="flex items-center gap-4 p-5 rounded-2xl bg-white border border-sand shadow-card">
+                            <div class="w-12 h-12 rounded-xl bg-sage-light text-sage-dark flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-sage-dark text-sm">Primary Service Areas</h3>
+                                <p class="text-xs text-sage-dark/75 mt-0.5">Kitengela, Athi River, Syokimau, Karen, Westlands & Greater Nairobi</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Channels (TikTok & Instagram) -->
+                    <div class="pt-2">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-sage-dark/60 mb-3">Follow Our Latest Setups & Unboxings</p>
+                        <div class="flex items-center gap-3">
+                            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-sage-dark text-ivory text-sm font-medium hover:bg-sage transition-colors">
+                                <i class="fa-brands fa-tiktok text-gold"></i>
+                                <span>TikTok</span>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white border border-sand text-sage-dark text-sm font-medium hover:border-gold transition-colors">
+                                <i class="fa-brands fa-instagram text-gold-dark"></i>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Consultation & Quote Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-sand shadow-soft">
+                    <!-- Form Container -->
+                    <form id="quote-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                        <div class="border-b border-sand/60 pb-4 mb-2">
+                            <h3 class="font-serif text-2xl font-semibold text-sage-dark">Request a Custom Quote</h3>
+                            <p class="text-xs text-sage-dark/65 mt-1">Fill out the details below and we will prepare a personalized estimate.</p>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <!-- Full Name -->
+                            <div>
+                                <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2">Full Name *</label>
+                                <input type="text" id="client-name" required placeholder="e.g., Wanjiku Mwangi" class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand text-sm text-sage-dark placeholder:text-sage-dark/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
+                            </div>
+
+                            <!-- Phone or Email -->
+                            <div>
+                                <label for="client-contact" class="block text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2">Phone (WhatsApp) or Email *</label>
+                                <input type="text" id="client-contact" required placeholder="e.g., +254 712 345 678" class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand text-sm text-sage-dark placeholder:text-sage-dark/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-3 gap-5">
+                            <!-- Event Type Dropdown -->
+                            <div class="sm:col-span-1">
+                                <label for="event-type" class="block text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2">Service / Event Type *</label>
+                                <select id="event-type" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand text-sm text-sage-dark focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
+                                    <option value="Full Event Planning & Coordination">Full Event Planning</option>
+                                    <option value="Bespoke Event Decor & Styling">Event Decor & Styling</option>
+                                    <option value="Wedding Planning & Decor">Wedding (Traditional / White)</option>
+                                    <option value="Corporate Event">Corporate Event / Gala</option>
+                                    <option value="Private Celebration">Birthday / Bridal / Baby Shower</option>
+                                    <option value="Wrap & Wonder — Luxury Gift Hamper">Wrap & Wonder Gift Hamper</option>
+                                </select>
+                            </div>
+
+                            <!-- Event / Delivery Date -->
+                            <div>
+                                <label for="event-date" class="block text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2">Event / Delivery Date *</label>
+                                <input type="date" id="event-date" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand text-sm text-sage-dark focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
+                            </div>
+
+                            <!-- Estimated Guest Count / Quantity -->
+                            <div>
+                                <label for="guest-count" class="block text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2">Guests / Hamper Qty</label>
+                                <input type="text" id="guest-count" placeholder="e.g., 120 guests or 15 boxes" class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand text-sm text-sage-dark placeholder:text-sage-dark/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Vision & Notes -->
+                        <div>
+                            <label for="event-notes" class="block text-xs font-semibold uppercase tracking-wider text-sage-dark mb-2">Tell Us About Your Vision, Venue & Theme</label>
+                            <textarea id="event-notes" rows="4" placeholder="Share your venue location (e.g., Kitengela, Karen, Westlands), preferred color palette, or hamper customization ideas..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-sand text-sm text-sage-dark placeholder:text-sage-dark/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 px-6 rounded-full bg-sage-dark text-ivory font-medium text-sm hover:bg-sage transition-all duration-300 shadow-soft flex items-center justify-center gap-2">
+                            <span>Submit Inquiry</span>
+                            <i class="fa-solid fa-paper-plane text-gold text-xs"></i>
+                        </button>
+                    </form>
+
+                    <!-- Instant Submission Confirmation State (Hidden by default) -->
+                    <div id="form-confirmation" class="hidden py-10 text-center space-y-5">
+                        <div class="w-16 h-16 rounded-full bg-sage-light text-sage-dark mx-auto flex items-center justify-center border-2 border-gold">
+                            <i class="fa-solid fa-check text-2xl"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Inquiry Received</span>
+                            <h3 class="font-serif text-3xl font-semibold text-sage-dark">Thank You, <span id="confirm-name">Guest</span>!</h3>
+                            <p class="text-sm text-sage-dark/75 max-w-md mx-auto leading-relaxed">
+                                We have logged your request for <strong id="confirm-service" class="text-sage-dark">your event</strong>. Our lead planner will reach out via <strong id="confirm-contact" class="text-sage-dark">your contact</strong> shortly.
+                            </p>
+                        </div>
+                        <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+                            <a id="confirm-whatsapp-link" href="https://wa.me/254702712444" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3 rounded-full bg-emerald-700 text-white text-sm font-medium hover:bg-emerald-800 transition-colors flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span>Fast-Track on WhatsApp</span>
+                            </a>
+                            <button onclick="resetQuoteForm()" class="w-full sm:w-auto px-6 py-3 rounded-full bg-ivory border border-sand text-sage-dark text-sm font-medium hover:bg-champagne transition-colors">
+                                Send Another Inquiry
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-sage-deep text-ivory/85 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-ivory/15">
+                
+                <!-- Brand Column -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-gold/20 flex items-center justify-center text-gold border border-gold/40">
+                            <i class="fa-solid fa-sparkles text-xs"></i>
+                        </div>
+                        <div>
+                            <span class="font-serif text-xl font-semibold text-white block leading-none">Mystical Wonders Events</span>
+                            <span class="text-[10px] uppercase tracking-[0.2em] text-gold-light block mt-1">& Wrap & Wonder Gifting</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-ivory/70 leading-relaxed max-w-sm">
+                        Bespoke event planning, timeless decor styling, and curated luxury gift hampers crafted with heart across Nairobi, Kitengela, and surrounding areas.
+                    </p>
+                    <div class="pt-1 space-y-1.5 text-xs text-ivory/80">
+                        <p>
+                            <a href="tel:+254702712444" class="hover:text-gold-light transition-colors inline-flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-gold"></i>
+                                <span>+254 702 712 444</span>
+                            </a>
+                        </p>
+                        <p>
+                            <a href="mailto:mysticalwondersevents@gmail.com" class="hover:text-gold-light transition-colors inline-flex items-center gap-2">
+                                <i class="fa-regular fa-envelope text-gold"></i>
+                                <span>mysticalwondersevents@gmail.com</span>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-gold-light">Explore</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-gold-light transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-gold-light transition-colors">Services & Packages</a></li>
+                        <li><a href="#portfolio" class="hover:text-gold-light transition-colors">Portfolio Gallery</a></li>
+                        <li><a href="#booking" class="hover:text-gold-light transition-colors">Book a Consultation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Summary -->
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-gold-light">Our Divisions</h4>
+                    <ul class="space-y-2.5 text-sm text-ivory/75">
+                        <li>• Weddings & Traditional Ceremonies</li>
+                        <li>• Corporate Events & Brand Activations</li>
+                        <li>• Luxury Tent & Floral Tablescape Decor</li>
+                        <li>• Wrap & Wonder — Custom Gift Hampers</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/55">
+                <p>&copy; <span id="current-year"></span> Mystical Wonders Events & Wrap & Wonder. All rights reserved.</p>
+                <p>Nairobi &bull; Kitengela &bull; Kenya</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // 1. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu when a link is tapped
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // 2. Services Tab Filtering
+        function switchServiceTab(selectedTab) {
+            // Update tab button styles
+            document.querySelectorAll('.service-tab').forEach(btn => {
+                btn.classList.remove('bg-sage-dark', 'text-ivory', 'shadow-sm');
+                btn.classList.add('bg-champagne/60', 'text-sage-dark');
+            });
+
+            const activeBtn = document.getElementById(`tab-${selectedTab}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-champagne/60', 'text-sage-dark');
+                activeBtn.classList.add('bg-sage-dark', 'text-ivory', 'shadow-sm');
+            }
+
+            // Show/hide or highlight cards smoothly
+            const cards = document.querySelectorAll('.service-card');
+            cards.forEach(card => {
+                if (selectedTab === 'all' || card.dataset.service === selectedTab) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Helper: Pre-select service in booking form and scroll down
+        function selectServiceAndScroll(serviceName) {
+            const selectEl = document.getElementById('event-type');
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value === serviceName) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 3. Portfolio Filter Logic
+        function filterPortfolio(category) {
+            document.querySelectorAll('.portfolio-filter').forEach(btn => {
+                btn.classList.remove('bg-sage-dark', 'text-ivory');
+                btn.classList.add('bg-white', 'border', 'border-sand', 'text-sage-dark');
+            });
+
+            const activeFilter = document.querySelector(`.portfolio-filter[data-filter="${category}"]`);
+            if (activeFilter) {
+                activeFilter.classList.remove('bg-white', 'border', 'border-sand', 'text-sage-dark');
+                activeFilter.classList.add('bg-sage-dark', 'text-ivory');
+            }
+
+            document.querySelectorAll('.portfolio-item').forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // 4. Lightbox Modal Data & Controls
+        const portfolioItemsData = [
+            {
+                category: 'Weddings & Decor',
+                title: 'Champagne & Sage Garden Reception',
+                desc: 'Full marquee styling, lush ivory and eucalyptus floral runners, gold chiavari seating, and warm fairy-light canopy.',
+                img: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85',
+                serviceValue: 'Wedding Planning & Decor'
+            },
+            {
+                category: 'Wrap & Wonder — Gift Hampers',
+                title: 'Executive Keepsake & Appreciation Box',
+                desc: 'Rigid magnetic keepsake box finished with custom gold-foil branding, satin ribbon, gourmet treats, and personalized greeting card.',
+                img: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=85',
+                serviceValue: 'Wrap & Wonder — Luxury Gift Hamper'
+            },
+            {
+                category: 'Corporate Events',
+                title: 'Annual Corporate Awards & Gala Dinner',
+                desc: 'End-to-end event production, stage backdrop styling, VIP table settings, and guest registration coordination in Nairobi.',
+                img: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=85',
+                serviceValue: 'Corporate Event'
+            },
+            {
+                category: 'Weddings & Decor',
+                title: 'Intimate Candlelit Evening Tablescape',
+                desc: 'Taper candles in brushed brass holders paired with textured champagne linens and organic garden rose arrangements.',
+                img: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=85',
+                serviceValue: 'Bespoke Event Decor & Styling'
+            },
+            {
+                category: 'Wrap & Wonder — Gift Hampers',
+                title: 'Satin Ribbon & Custom Bridal Trousseau Boxes',
+                desc: 'Curated bridesmaid proposal hampers and luxury gift wrapping tailored to match your wedding color palette.',
+                img: 'https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=1200&q=85',
+                serviceValue: 'Wrap & Wonder — Luxury Gift Hamper'
+            },
+            {
+                category: 'Corporate Events',
+                title: 'Brand Launch & VIP Cocktail Lounge',
+                desc: 'Modern lounge seating, branded floral installations, and seamless hospitality management for an executive product unveiling.',
+                img: 'https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=85',
+                serviceValue: 'Corporate Event'
+            }
+        ];
+
+        let currentLightboxIndex = 0;
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            const item = portfolioItemsData[index];
+            document.getElementById('lightbox-img').src = item.img;
+            document.getElementById('lightbox-category').textContent = item.category;
+            document.getElementById('lightbox-title').textContent = item.title;
+            document.getElementById('lightbox-desc').textContent = item.desc;
+            
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function bookFromLightbox() {
+            const item = portfolioItemsData[currentLightboxIndex];
+            closeLightbox();
+            selectServiceAndScroll(item.serviceValue);
+            document.getElementById('event-notes').value = `Interested in a style similar to: "${item.title}". `;
+        }
+
+        // Close lightbox on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // 5. Copy Email Helper (Using execCommand for iFrame compatibility)
+        function copyEmail() {
+            const emailText = document.getElementById('business-email').textContent;
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById('copy-email-btn');
+            const originalText = btn.textContent;
+            btn.textContent = 'Copied!';
+            btn.classList.add('bg-sage-dark', 'text-ivory');
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.classList.remove('bg-sage-dark', 'text-ivory');
+            }, 2000);
+        }
+
+        // 6. Booking Form Submission & Instant Confirmation Feedback
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('client-name').value.trim();
+            const contact = document.getElementById('client-contact').value.trim();
+            const service = document.getElementById('event-type').value;
+            const date = document.getElementById('event-date').value;
+            const guests = document.getElementById('guest-count').value.trim();
+
+            // Populate confirmation message
+            document.getElementById('confirm-name').textContent = name;
+            document.getElementById('confirm-service').textContent = service;
+            document.getElementById('confirm-contact').textContent = contact;
+
+            // Prepare pre-filled WhatsApp fast-track message
+            const waText = encodeURIComponent(
+                `Hello Mystical Wonders Events! My name is ${name}. I just submitted an inquiry for ${service} on ${date}${guests ? ` (${guests})` : ''}.`
+            );
+            document.getElementById('confirm-whatsapp-link').href = `https://wa.me/254702712444?text=${waText}`;
+
+            // Swap form with confirmation view
+            document.getElementById('quote-form').classList.add('hidden');
+            document.getElementById('form-confirmation').classList.remove('hidden');
+        }
+
+        function resetQuoteForm() {
+            document.getElementById('quote-form').reset();
+            document.getElementById('form-confirmation').classList.add('hidden');
+            document.getElementById('quote-form').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
+```
