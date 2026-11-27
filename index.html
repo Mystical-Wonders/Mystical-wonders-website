@@ -3,25 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mystical Wonders Events &amp; Wrap &amp; Wonder | Event Planning, Decor &amp; Hampers</title>
-  <meta name="description" content="Bespoke event planning, decor, and curated gift hampers by Wrap & Wonder across Nairobi and Kitengela." />
+  <title>Mystical Wonders Events &amp; Wrap &amp; Wonder | Bespoke Event Planning, Decor &amp; Luxury Hampers</title>
+  <meta name="description" content="Bespoke event planning, luxury decor styling, and curated gift hampers by Wrap & Wonder across Nairobi, Kitengela, and surrounding areas." />
 
-  <!-- Open Graph Meta Tags -->
+  <!-- Explicit Open Graph Meta Tags for Facebook, WhatsApp & Social Previews -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mystical Wonders Events &amp; Wrap &amp; Wonder" />
   <meta property="og:title" content="Mystical Wonders Events &amp; Wrap &amp; Wonder" />
-  <meta property="og:description" content="Bespoke event planning, decor, and curated gift hampers by Wrap & Wonder across Nairobi and Kitengela." />
+  <meta property="og:description" content="Bespoke event planning, luxury decor styling, and curated gift hampers by Wrap & Wonder across Nairobi, Kitengela, and surrounding areas." />
   <meta property="og:url" content="https://mystical-wonders.github.io/mystical-wonders-website/" />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:image" content="https://i.ibb.co/gbgJChLg/FB-IMG-1649745222423.jpg" />
+  <meta property="og:image:secure_url" content="https://i.ibb.co/gbgJChLg/FB-IMG-1649745222423.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Luxury draped marquee wedding and event setup by Mystical Wonders Events" />
+
+  <!-- Twitter / X Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mystical Wonders Events &amp; Wrap &amp; Wonder" />
+  <meta name="twitter:description" content="Bespoke event planning, luxury decor styling, and curated gift hampers by Wrap & Wonder across Nairobi and Kitengela." />
+  <meta name="twitter:image" content="https://i.ibb.co/gbgJChLg/FB-IMG-1649745222423.jpg" />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #faf7f4;
-      --surface: #ffffff;
-      --text: #1f1a17;
-      --muted: #635850;
-      --accent: #8c5a3c;
-      --accent-dark: #6b4229;
-      --border: #e7dfd8;
+      --ivory: #fbf9f5;
+      --champagne: #f3ece1;
+      --champagne-dark: #e6dac8;
+      --sage: #2f4338;
+      --sage-light: #415b4d;
+      --gold: #b88e44;
+      --gold-light: #d4af6a;
+      --text-main: #222623;
+      --text-muted: #5c635e;
+      --white: #ffffff;
+      --border: rgba(184, 142, 68, 0.24);
+      --shadow: 0 14px 36px rgba(47, 67, 56, 0.08);
     }
 
     * {
@@ -30,11 +50,22 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--ivory);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 600;
+      color: var(--sage);
     }
 
     a {
@@ -47,19 +78,20 @@
       max-width: 100%;
     }
 
+    /* Navigation */
     header {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: rgba(250, 247, 244, 0.95);
-      backdrop-filter: blur(8px);
+      z-index: 40;
+      background: rgba(251, 249, 245, 0.94);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
 
-    .nav-wrap {
-      max-width: 1080px;
+    .nav-container {
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 15px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -67,333 +99,713 @@
       flex-wrap: wrap;
     }
 
-    .brand {
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.2rem;
       font-weight: 700;
-      font-size: 1.05rem;
+      color: var(--sage);
       letter-spacing: 0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 600;
     }
 
     nav {
       display: flex;
-      gap: 18px;
-      font-size: 0.95rem;
-      color: var(--muted);
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
     }
 
     nav a:hover {
-      color: var(--accent);
+      color: var(--sage);
     }
 
+    .nav-cta {
+      background: var(--sage);
+      color: var(--ivory) !important;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--sage-light);
+    }
+
+    /* Layout Helpers */
     .container {
-      max-width: 1080px;
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 40px 20px;
+      padding: 0 22px;
     }
 
-    .hero {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 28px;
+    section {
+      padding: 72px 0;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 42px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
       align-items: center;
-      padding: 24px 0 48px;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary {
+      background: var(--sage);
+      color: var(--ivory);
+    }
+
+    .btn-primary:hover {
+      background: var(--sage-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--white);
+    }
+
+    .btn-gold:hover {
+      background: #a47c36;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--sage);
+      color: var(--sage);
+    }
+
+    .btn-outline:hover {
+      background: var(--champagne);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(180deg, var(--champagne) 0%, var(--ivory) 100%);
+      padding: 56px 0 76px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 40px;
+      align-items: center;
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.15;
-      margin-bottom: 14px;
+      font-size: clamp(2.15rem, 4.3vw, 3.35rem);
+      line-height: 1.14;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+      font-style: italic;
     }
 
     .hero p {
-      color: var(--muted);
-      margin-bottom: 22px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      margin-bottom: 28px;
+      max-width: 540px;
     }
 
-    .hero-img {
-      width: 100%;
-      height: 360px;
-      object-fit: cover;
-      border-radius: 16px;
-      border: 1px solid var(--border);
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
     }
 
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      padding: 12px 22px;
-      border-radius: 999px;
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.84rem;
+      color: var(--sage);
       font-weight: 600;
-      font-size: 0.95rem;
     }
 
-    .btn:hover {
-      background: var(--accent-dark);
+    .hero-badges span::before {
+      content: "✦ ";
+      color: var(--gold);
     }
 
-    h2 {
-      font-size: 1.75rem;
-      margin-bottom: 8px;
+    .hero-media {
+      position: relative;
     }
 
-    .section-sub {
-      color: var(--muted);
-      margin-bottom: 24px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-      margin-bottom: 48px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-    }
-
-    .card img {
+    .hero-main-img {
       width: 100%;
-      height: 210px;
+      height: 440px;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-floating-card {
+      position: absolute;
+      bottom: -18px;
+      left: -18px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+      max-width: 250px;
+    }
+
+    .hero-floating-card strong {
+      display: block;
+      font-family: "Playfair Display", serif;
+      color: var(--sage);
+      font-size: 1rem;
+    }
+
+    .hero-floating-card span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Services Section */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 26px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 230px;
       object-fit: cover;
     }
 
-    .card-body {
-      padding: 18px;
+    .service-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
     }
 
-    .card-body h3 {
-      font-size: 1.15rem;
+    .service-tag {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 700;
       margin-bottom: 6px;
     }
 
-    .card-body p {
-      color: var(--muted);
-      font-size: 0.95rem;
+    .service-body h3 {
+      font-size: 1.35rem;
+      margin-bottom: 10px;
     }
 
-    .filters {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
+    .service-body p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .service-list {
+      list-style: none;
       margin-bottom: 20px;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .service-list li {
+      padding: 4px 0;
+    }
+
+    .service-list li::before {
+      content: "✓ ";
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Portfolio Section */
+    .portfolio-section {
+      background: var(--champagne);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 34px;
     }
 
     .filter-btn {
+      background: var(--white);
       border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      padding: 8px 14px;
+      color: var(--sage);
+      padding: 9px 18px;
       border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
       cursor: pointer;
-      font-size: 0.9rem;
+      transition: all 0.2s ease;
     }
 
-    .filter-btn.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--sage);
+      color: var(--ivory);
+      border-color: var(--sage);
     }
 
-    .contact-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
+    .portfolio-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .portfolio-item {
+      background: var(--white);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-4px);
+    }
+
+    .portfolio-thumb {
+      position: relative;
+      height: 240px;
+      overflow: hidden;
+    }
+
+    .portfolio-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .portfolio-item:hover .portfolio-thumb img {
+      transform: scale(1.05);
+    }
+
+    .portfolio-pill {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(47, 67, 56, 0.88);
+      color: var(--ivory);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .portfolio-meta {
+      padding: 16px 18px;
+    }
+
+    .portfolio-meta h3 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .portfolio-meta p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(24, 32, 27, 0.84);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-card {
+      background: var(--ivory);
+      border-radius: 20px;
+      max-width: 780px;
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(47, 67, 56, 0.9);
+      color: var(--white);
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+
+    .lightbox-card img {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: cover;
+      background: #111;
+    }
+
+    .lightbox-details {
+      padding: 22px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Booking & Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-info-card,
+    .quote-form-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-info-card h3,
+    .quote-form-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 14px;
+      margin: 22px 0;
+    }
+
+    .contact-row {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--ivory);
+      border: 1px solid var(--border);
+    }
+
+    .contact-row small {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .contact-row strong,
+    .contact-row a {
+      font-size: 0.98rem;
+      color: var(--sage);
+      font-weight: 600;
+    }
+
+    .copy-pill {
+      margin-top: 8px;
+      display: inline-block;
+      background: var(--champagne);
+      border: 1px solid var(--border);
+      color: var(--sage);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
     }
 
     form {
       display: grid;
+      gap: 14px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 12px;
     }
 
-    input, textarea {
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--sage);
+      margin-bottom: 5px;
+    }
+
+    input, select, textarea {
       width: 100%;
-      padding: 11px 14px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font: inherit;
-      background: #fff;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--champagne-dark);
+      background: var(--ivory);
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text-main);
     }
 
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: var(--white);
+    }
+
+    .form-feedback {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #edf5f0;
+      border: 1px solid #b6d4c2;
+      color: var(--sage);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Footer */
     footer {
+      background: var(--sage);
+      color: var(--champagne);
+      padding: 36px 22px;
       text-align: center;
-      padding: 28px 20px;
-      color: var(--muted);
-      font-size: 0.9rem;
-      border-top: 1px solid var(--border);
-      margin-top: 40px;
+      font-size: 0.88rem;
     }
 
-    @media (max-width: 780px) {
-      .hero, .contact-box {
+    footer p + p {
+      margin-top: 6px;
+      opacity: 0.82;
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .contact-grid {
         grid-template-columns: 1fr;
       }
-      .hero-img {
-        height: 260px;
+
+      .hero-main-img {
+        height: 320px;
+      }
+
+      .hero-floating-card {
+        position: static;
+        margin-top: 14px;
+        max-width: 100%;
+      }
+
+      .form-row-2 {
+        grid-template-columns: 1fr;
       }
     }
   </style>
 </head>
 <body>
+
+  <!-- Header -->
   <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#">Mystical Wonders Events &amp; Wrap &amp; Wonder</a>
+    <div class="nav-container">
+      <a href="#" class="brand-lockup">
+        <span class="brand-title">Mystical Wonders Events</span>
+        <span class="brand-sub">&amp; Wrap &amp; Wonder</span>
+      </a>
       <nav>
         <a href="#services">Services</a>
-        <a href="#portfolio">Gallery</a>
-        <a href="#contact">Book</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-cta">Request a Quote</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
       <div>
-        <h1>Unforgettable Events &amp; Thoughtful Gift Hampers</h1>
-        <p>Serving Nairobi, Kitengela, and surrounding areas with seamless event coordination, styled decor, and signature gift wrapping by Wrap &amp; Wonder.</p>
-        <a class="btn" href="#contact">Request a Quote</a>
-      </div>
-      <img
-        class="hero-img"
-        src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80"
-        alt="Styled event table setup by Mystical Wonders Events"
-      />
-    </section>
-
-    <section id="services">
-      <h2>Our Services</h2>
-      <p class="section-sub">Tailored setups for celebrations, corporate gatherings, and special gifting moments.</p>
-      <div class="grid-3">
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Full event planning and coordination" />
-          <div class="card-body">
-            <h3>Event Planning &amp; Coordination</h3>
-            <p>End-to-end planning, vendor coordination, and smooth day-of execution for weddings, birthdays, and milestones.</p>
-          </div>
-        </article>
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="Bespoke event decor styling" />
-          <div class="card-body">
-            <h3>Bespoke Event Decor</h3>
-            <p>Custom backdrops, table styling, floral accents, and cohesive themes designed around your vision.</p>
-          </div>
-        </article>
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80" alt="Wrap & Wonder curated gift hampers" />
-          <div class="card-body">
-            <h3>Wrap &amp; Wonder Hampers</h3>
-            <p>Curated gift boxes, ribbon finishes, and thoughtful hampers crafted for personal and corporate gifting.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="portfolio">
-      <h2>Recent Highlights</h2>
-      <p class="section-sub">Filter by category to browse event styling and hamper ideas.</p>
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="events">Events &amp; Decor</button>
-        <button class="filter-btn" data-filter="hampers">Wrap &amp; Wonder</button>
-      </div>
-      <div class="grid-3" id="portfolio-grid"></div>
-    </section>
-
-    <section id="contact" style="margin-top: 48px;">
-      <h2>Get in Touch</h2>
-      <p class="section-sub">Share your event date, location, or hamper request and we will follow up.</p>
-      <div class="contact-box">
-        <div>
-          <h3>Direct Contact</h3>
-          <p style="margin-top: 8px; color: var(--muted);">
-            <strong>Phone / WhatsApp:</strong> <a href="tel:+254702712444">+254 702 712 444</a><br />
-            <strong>Email:</strong> <a href="mailto:mysticalwondersevents@gmail.com">mysticalwondersevents@gmail.com</a><br />
-            <strong>Areas Served:</strong> Nairobi, Kitengela &amp; nearby areas
-          </p>
+        <span class="eyebrow">Nairobi &bull; Kitengela &bull; Surrounding Areas</span>
+        <h1>Timeless Celebrations &amp; <span>Curated Luxury</span> Gifting</h1>
+        <p>
+          From grand marquee weddings and refined corporate galas to signature gift hampers by <strong>Wrap &amp; Wonder</strong>, we craft unforgettable experiences with seamless coordination and bespoke styling.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book Your Event</a>
+          <a href="#portfolio" class="btn btn-outline">Explore Portfolio</a>
         </div>
-        <form id="inquiry-form">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="tel" name="phone" placeholder="Phone or WhatsApp Number" required />
-          <textarea name="message" rows="4" placeholder="Tell us about your event or gift hamper..." required></textarea>
-          <button class="btn" type="submit">Send via WhatsApp</button>
-        </form>
+        <div class="hero-badges">
+          <span>Full Event Planning</span>
+          <span>Bespoke Decor Styling</span>
+          <span>Wrap &amp; Wonder Hampers</span>
+        </div>
       </div>
-    </section>
-  </main>
 
-  <footer>
-    <p>&copy; Mystical Wonders Events &amp; Wrap &amp; Wonder. All rights reserved.</p>
-  </footer>
+      <div class="hero-media">
+        <img
+          class="hero-main-img"
+          src="https://i.ibb.co/gbgJChLg/FB-IMG-1649745222423.jpg"
+          alt="Draped marquee luxury event table setup by Mystical Wonders Events"
+        />
+        <div class="hero-floating-card">
+          <strong>Wrap &amp; Wonder</strong>
+          <span>Bespoke gift wrapping &amp; curated hampers for every milestone.</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <script>
-    const portfolioItems = [
-      {
-        title: "Garden Celebration Styling",
-        category: "events",
-        image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80",
-        description: "Warm table accents and coordinated centerpiece details."
-      },
-      {
-        title: "Intimate Gathering Setup",
-        category: "events",
-        image: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80",
-        description: "Clean lighting and tailored seating layout for special guests."
-      },
-      {
-        title: "Signature Gift Wrapping",
-        category: "hampers",
-        image: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
-        description: "Neatly wrapped boxes finished with textured ribbons and tags."
-      }
-    ];
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Our Signature Offerings</span>
+        <h2>Thoughtfully Designed From Concept to Celebration</h2>
+        <p>Select a service pillar below to pre-fill your custom quote request.</p>
+      </div>
 
-    const grid = document.getElementById("portfolio-grid");
-    const buttons = document.querySelectorAll(".filter-btn");
-
-    function renderPortfolio(filter) {
-      grid.innerHTML = "";
-      const filtered = filter === "all"
-        ? portfolioItems
-        : portfolioItems.filter((item) => item.category === filter);
-
-      filtered.forEach((item) => {
-        const card = document.createElement("article");
-        card.className = "card";
-        card.innerHTML = `
-          <img src="${item.image}" alt="${item.title}" />
-          <div class="card-body">
-            <h3>${item.title}</h3>
-            <p>${item.description}</p>
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <article class="service-card">
+          <img
+            src="https://i.ibb.co/zhL7nb1G/FB-IMG-1649745272184.jpg"
+            alt="Full event planning and marquee reception setup"
+          />
+          <div class="service-body">
+            <span class="service-tag">Pillar 01</span>
+            <h3>Full Event Planning &amp; Coordination</h3>
+            <p>End-to-end event management, budgeting, vendor sourcing, and calm day-of execution so you can be fully present with your guests.</p>
+            <ul class="service-list">
+              <li>Weddings, Ruracio &amp; Milestone Parties</li>
+              <li>Vendor Sourcing &amp; Timeline Management</li>
+              <li>On-Site Setup &amp; Guest Flow Coordination</li>
+            </ul>
+            <button type="button" class="btn btn-outline select-service-btn" data-service="Full Event Planning & Coordination">
+              Inquire About Planning
+            </button>
           </div>
-        `;
-        grid.appendChild(card);
-      });
-    }
+        </article>
 
-    renderPortfolio("all");
-
-    buttons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        buttons.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderPortfolio(btn.dataset.filter);
-      });
-    });
-
-    document.getElementById("inquiry-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const data = new FormData(e.target);
-      const text = `Hello Mystical Wonders Events, my name is ${data.get("name")} (${data.get("phone")}). ${data.get("message")}`;
-      const url = `https://wa.me/254702712444?text=${encodeURIComponent(text)}`;
-      window.open(url, "_blank", "noopener");
-    });
-  </script>
-</body>
-          </html>
+        <!-- Service 2 -->
+        <article class="service-card">
+          <img
+            src="https://i.ibb.co/x8c6bsmX/IMG-20220312-140144.jpg"
+            alt="Bespoke floral centerpiece and charger plate table styling"
+          />
+          <div class="service-body">
+            <span class="service-tag">Pillar 02</span>
+            <h3>Bespoke Event Decor</h3>
+            <p>Tailored tablescapes, luxury draping, floral lanterns, cultural accents, and ambient lighting curated around your theme and venue.</p>
+            <ul class="service-list">
+              <li>Marquee Draping &amp; Chandelier Lighting</li>
+              <li>Charger Plates, Linens &amp; Floral Centerpieces</li>
+              <li>Corporate &amp; Cultural Theme Styling</li>
+            </ul>
+            <button type="button" class="btn btn-outline select-service-btn" data-service="Bespoke Event Decor">
+              Inquire About Decor
+            </button>
+          </div>
+        </arti
