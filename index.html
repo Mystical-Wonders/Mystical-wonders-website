@@ -808,4 +808,415 @@
               Inquire About Decor
             </button>
           </div>
-        </arti
+        </article>
+
+        <!-- Service 3 -->
+        <article class="service-card">
+          <img
+            src="https://i.ibb.co/Xky6stNz/IMG-20190926-WA0009.jpg"
+            alt="Wrap & Wonder bespoke gift hampers and luxury presentation"
+          />
+          <div class="service-body">
+            <span class="service-tag">Pillar 03 &bull; Wrap &amp; Wonder</span>
+            <h3>Luxury Gift Hampers &amp; Wrapping</h3>
+            <p>Elevated gifting for weddings, bridal showers, birthdays, and corporate appreciation—styled with premium boxes, ribbons, and keepsake details.</p>
+            <ul class="service-list">
+              <li>Custom Curated Celebration Hampers</li>
+              <li>Executive &amp; Corporate Client Gifting</li>
+              <li>Bespoke Luxury Gift Wrapping</li>
+            </ul>
+            <button type="button" class="btn btn-gold select-service-btn" data-service="Wrap & Wonder Luxury Gift Hampers">
+              Order a Hamper
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Portfolio Section -->
+  <section id="portfolio" class="portfolio-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Curated Gallery</span>
+        <h2>Moments Styled by Mystical Wonders</h2>
+        <p>Filter by event style or tap any setup to inspect the tablescape, lighting, and decor details.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-filter="all">All Work (15)</button>
+        <button type="button" class="filter-btn" data-filter="weddings">Weddings &amp; Decor</button>
+        <button type="button" class="filter-btn" data-filter="corporate">Corporate &amp; Cultural</button>
+        <button type="button" class="filter-btn" data-filter="hampers">Outdoor &amp; Celebrations</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-card">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-details">
+        <div>
+          <span class="eyebrow" id="lightbox-cat" style="margin-bottom: 4px;">Category</span>
+          <h3 id="lightbox-title">Setup Title</h3>
+          <p id="lightbox-desc" style="color: var(--text-muted); font-size: 0.92rem; margin-top: 4px;"></p>
+        </div>
+        <button type="button" class="btn btn-primary" id="lightbox-inquire">Request Similar Style</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking & Direct Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Let’s Plan Together</span>
+        <h2>Request a Quotation or Consultation</h2>
+        <p>Share your celebration date, venue area, and vision—we respond promptly via WhatsApp or email.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Card -->
+        <div class="contact-info-card">
+          <h3>Direct Contact &amp; Socials</h3>
+          <p style="color: var(--text-muted); font-size: 0.94rem;">
+            Serving Nairobi, Kitengela, Syokimau, and surrounding destinations for weddings, private celebrations, corporate functions, and Wrap &amp; Wonder gifting.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-row">
+              <small>Phone &amp; WhatsApp</small>
+              <a href="tel:+254702712444">+254 702 712 444</a>
+            </div>
+
+            <div class="contact-row">
+              <small>Email Address</small>
+              <a href="mailto:mysticalwondersevents@gmail.com">mysticalwondersevents@gmail.com</a>
+              <div>
+                <button type="button" class="copy-pill" id="copy-email-btn">Copy Email Address</button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <small>Service Areas</small>
+              <strong>Nairobi, Kitengela &amp; Surrounding Areas</strong>
+            </div>
+          </div>
+
+          <a
+            href="https://wa.me/254702712444?text=Hello%20Mystical%20Wonders%20Events%20%26%20Wrap%20%26%20Wonder%2C%20I%20would%20like%20to%20inquire%20about%20your%20services."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-gold"
+            style="width: 100%;"
+          >
+            Chat Directly on WhatsApp
+          </a>
+
+          <div class="social-row">
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="btn btn-outline" style="flex: 1; padding: 10px 16px; font-size: 0.85rem;">TikTok</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="btn btn-outline" style="flex: 1; padding: 10px 16px; font-size: 0.85rem;">Instagram</a>
+          </div>
+        </div>
+
+        <!-- Quote Request Form -->
+        <div class="quote-form-card">
+          <h3>Send an Event or Hamper Inquiry</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 18px;">
+            Fill in your details below to launch an instant pre-filled WhatsApp quote request.
+          </p>
+
+          <form id="quote-form">
+            <div class="form-row-2">
+              <div>
+                <label for="client-name">Your Name</label>
+                <input type="text" id="client-name" name="name" placeholder="e.g., Grace Mwangi" required />
+              </div>
+              <div>
+                <label for="client-phone">Phone / WhatsApp</label>
+                <input type="tel" id="client-phone" name="phone" placeholder="e.g., +254 7XX XXX XXX" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div>
+                <label for="service-select">Service Needed</label>
+                <select id="service-select" name="service">
+                  <option value="Full Event Planning & Coordination">Full Event Planning &amp; Coordination</option>
+                  <option value="Bespoke Event Decor">Bespoke Event Decor</option>
+                  <option value="Wrap & Wonder Luxury Gift Hampers">Wrap &amp; Wonder Luxury Gift Hampers</option>
+                  <option value="Complete Wedding / Event Package">Complete Wedding / Event Package</option>
+                </select>
+              </div>
+              <div>
+                <label for="event-date">Event / Delivery Date</label>
+                <input type="date" id="event-date" name="date" />
+              </div>
+            </div>
+
+            <div>
+              <label for="event-location">Location / Venue &amp; Guest Count</label>
+              <input type="text" id="event-location" name="location" placeholder="e.g., Kitengela / Karen &bull; 120 Guests" />
+            </div>
+
+            <div>
+              <label for="event-notes">Tell Us About Your Vision</label>
+              <textarea id="event-notes" name="notes" rows="4" placeholder="Share your theme colors, event type, or gift hamper preferences..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Send Quote Request via WhatsApp
+            </button>
+
+            <div class="form-feedback" id="form-feedback">
+              Thank you! Your inquiry details are ready—opening WhatsApp to connect you directly with Mystical Wonders Events.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <footer>
+    <p>&copy; <span id="year"></span> Mystical Wonders Events &amp; Wrap &amp; Wonder. All Rights Reserved.</p>
+    <p>Nairobi &amp; Kitengela, Kenya &bull; +254 702 712 444 &bull; mysticalwondersevents@gmail.com</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // All 15 Uploaded Portfolio Photos
+    const portfolioItems = [
+      {
+        title: "Emerald & Gold Draped Marquee Reception",
+        category: "weddings",
+        categoryLabel: "Weddings & Decor",
+        image: "https://i.ibb.co/gbgJChLg/FB-IMG-1649745222423.jpg",
+        description: "Ivory ceiling draping with warm fairy lights, white Chiavari chairs, gold beaded charger plates, and deep emerald napkins."
+      },
+      {
+        title: "Grand Teal & Ivory Tent Reception",
+        category: "weddings",
+        categoryLabel: "Weddings & Decor",
+        image: "https://i.ibb.co/zhL7nb1G/FB-IMG-1649745272184.jpg",
+        description: "Expansive draped marquee styled with teal head tables, crisp white guest rounds, and lantern floral arrangements."
+      },
+      {
+        title: "Emerald Velvet & Floral Lantern Table",
+        category: "weddings",
+        categoryLabel: "Weddings & Decor",
+        image: "https://i.ibb.co/x8c6bsmX/IMG-20220312-140144.jpg",
+        description: "Close-up luxury place setting featuring silver beaded charger plates, textured runner, and white lantern rose centerpiece."
+      },
+      {
+        title: "Teal & Tangerine Lantern Banquet",
+        category: "weddings",
+        categoryLabel: "Weddings & Decor",
+        image: "https://i.ibb.co/kV5TPg8q/IMG-20210626-093205.jpg",
+        description: "Long banquet table dressed in rich teal linen with white wooden lanterns and vibrant orange-and-plum florals."
+      },
+      {
+        title: "Afro-Chic Indoor Gala & Conference Setup",
+        category: "corporate",
+        categoryLabel: "Corporate & Cultural",
+        image: "https://i.ibb.co/7JVj6m7V/IMG-20221001-120813.jpg",
+        description: "Sophisticated black banquet tables accented with kente runners, gold charger plates, royal blue napkins, and terracotta centerpieces."
+      },
+      {
+        title: "Garden Deck Cultural Celebration",
+        category: "corporate",
+        categoryLabel: "Corporate & Cultural",
+        image: "https://i.ibb.co/YFFQLWzr/CDE-3133.jpg",
+        description: "Elevated wooden pavilion styled with white phoenix chairs, woven placemats, traditional gourd centerpieces, and warm Edison bulbs."
+      },
+      {
+        title: "Canopy Pavilion Round Table Styling",
+        category: "corporate",
+        categoryLabel: "Corporate & Cultural",
+        image: "https://i.ibb.co/1fTb80fx/CDE-2946.jpg",
+        description: "Coordinated tablescapes featuring beaded calabash centerpieces, colorful woven runners, and crisp white seating."
+      },
+      {
+        title: "Milestone Garden Pavilion Reception",
+        category: "corporate",
+        categoryLabel: "Corporate & Cultural",
+        image: "https://i.ibb.co/mC3TBZ7M/CDE-2927.jpg",
+        description: "Full-venue outdoor terrace setup blending lush greenery with patterned runners and custom celebration backdrop."
+      },
+      {
+        title: "Twilight String-Light Pavilion",
+        category: "hampers",
+        categoryLabel: "Outdoor & Celebrations",
+        image: "https://i.ibb.co/WWDN0G4C/IMG-20221202-173334.jpg",
+        description: "Evening ambiance with warm overhead string lights, glowing lantern accents, and open-air terrace seating."
+      },
+      {
+        title: "Open-Air Garden Terrace Setup",
+        category: "hampers",
+        categoryLabel: "Outdoor & Celebrations",
+        image: "https://i.ibb.co/CpggPJKZ/IMG-20221202-173126.jpg",
+        description: "Wide-angle view of the elevated garden pavilion dressed with bespoke woven columns and manicured lawn."
+      },
+      {
+        title: "Signature Celebration Styling I",
+        category: "weddings",
+        categoryLabel: "Weddings & Decor",
+        image: "https://i.ibb.co/Xky6stNz/IMG-20190926-WA0009.jpg",
+        description: "Bespoke event styling and curated presentation crafted by Mystical Wonders Events."
+      },
+      {
+        title: "Signature Celebration Styling II",
+        category: "weddings",
+        categoryLabel: "Weddings & Decor",
+        image: "https://i.ibb.co/xtJTLYYW/IMG-20190926-WA0008.jpg",
+        description: "Tailored decor accents and coordinated event presentation for memorable gatherings."
+      },
+      {
+        title: "Signature Celebration Styling III",
+        category: "hampers",
+        categoryLabel: "Outdoor & Celebrations",
+        image: "https://i.ibb.co/KjR63kjw/IMG-20190926-WA0007.jpg",
+        description: "Thoughtful event finishing details designed for seamless guest hospitality."
+      },
+      {
+        title: "Signature Celebration Styling IV",
+        category: "hampers",
+        categoryLabel: "Outdoor & Celebrations",
+        image: "https://i.ibb.co/DDS9Zzk1/IMG-20190926-WA0005.jpg",
+        description: "Custom decor and celebration layout executed by Mystical Wonders Events."
+      },
+      {
+        title: "Signature Celebration Styling V",
+        category: "corporate",
+        categoryLabel: "Corporate & Cultural",
+        image: "https://i.ibb.co/JWX2xPJt/IMG-20190926-WA0006.jpg",
+        description: "Cohesive styling and event coordination across Nairobi and Kitengela."
+      }
+    ];
+
+    const portfolioGrid = document.getElementById("portfolio-grid");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCat = document.getElementById("lightbox-cat");
+    const lightboxTitle = document.getElementById("lightbox-title");
+    const lightboxDesc = document.getElementById("lightbox-desc");
+    const lightboxInquire = document.getElementById("lightbox-inquire");
+    let currentLightboxTitle = "";
+
+    function renderPortfolio(filter) {
+      portfolioGrid.innerHTML = "";
+      const items = filter === "all"
+        ? portfolioItems
+        : portfolioItems.filter((item) => item.category === filter);
+
+      items.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "portfolio-item";
+        card.innerHTML = `
+          <div class="portfolio-thumb">
+            <img src="${item.image}" alt="${item.title}" loading="lazy" />
+            <span class="portfolio-pill">${item.categoryLabel}</span>
+          </div>
+          <div class="portfolio-meta">
+            <h3>${item.title}</h3>
+            <p>${item.description}</p>
+          </div>
+        `;
+        card.addEventListener("click", () => openLightbox(item));
+        portfolioGrid.appendChild(card);
+      });
+    }
+
+    function openLightbox(item) {
+      currentLightboxTitle = item.title;
+      lightboxImg.src = item.image;
+      lightboxImg.alt = item.title;
+      lightboxCat.textContent = item.categoryLabel;
+      lightboxTitle.textContent = item.title;
+      lightboxDesc.textContent = item.description;
+      lightbox.classList.add("open");
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+    }
+
+    document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    lightboxInquire.addEventListener("click", () => {
+      closeLightbox();
+      const notes = document.getElementById("event-notes");
+      notes.value = `I would like a quote inspired by "${currentLightboxTitle}". `;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+      notes.focus();
+    });
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderPortfolio(btn.dataset.filter);
+      });
+    });
+
+    renderPortfolio("all");
+
+    // Pre-select Service in Quote Form
+    document.querySelectorAll(".select-service-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const select = document.getElementById("service-select");
+        select.value = btn.dataset.service;
+        document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+        document.getElementById("client-name").focus();
+      });
+    });
+
+    // Copy Email Button
+    const copyEmailBtn = document.getElementById("copy-email-btn");
+    copyEmailBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("mysticalwondersevents@gmail.com");
+        copyEmailBtn.textContent = "Copied!";
+        setTimeout(() => {
+          copyEmailBtn.textContent = "Copy Email Address";
+        }, 2500);
+      } catch {
+        copyEmailBtn.textContent = "mysticalwondersevents@gmail.com";
+      }
+    });
+
+    // Quote Form -> WhatsApp Submission
+    document.getElementById("quote-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("client-name").value.trim();
+      const phone = document.getElementById("client-phone").value.trim();
+      const service = document.getElementById("service-select").value;
+      const date = document.getElementById("event-date").value || "Flexible";
+      const location = document.getElementById("event-location").value.trim() || "Not specified";
+      const notes = document.getElementById("event-notes").value.trim();
+
+      const message =
+        `Hello Mystical Wonders Events & Wrap & Wonder,\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Service: ${service}\n` +
+        `Date: ${date}\n` +
+        `Location/Guests: ${location}\n` +
+        `Details: ${notes}`;
+
+      document.getElementById("form-feedback").style.display = "block";
+      const waUrl = `https://wa.me/254702712444?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
